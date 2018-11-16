@@ -117,6 +117,7 @@
 * [[Morocco]]
 * [[Mozambique]]
 * [[Namibia]]
+* [[Nauru]]
 * [[Nepal]]
 * [[New Zealand]]
 * [[Nicaragua]]
@@ -144,7 +145,6 @@
 * [[Saint Vincent and the Grenadines]]
 * [[Samoa]]
 * [[Sao Tome and Principe]]
-* [[Saudi Arabia]]
 * [[Senegal]]
 * [[Serbia]]
 * [[Seychelles]]
@@ -199,3 +199,4 @@
 * South Sudan
 * Central African Republic
 * North Korea
+* [[Saudi Arabia]]
