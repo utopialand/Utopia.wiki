@@ -1,4 +1,4 @@
-* [[Afghanistan]]
+
 * [[Albania]]
 * [[Algeria]]
 * [[Andorra]]
@@ -197,3 +197,5 @@
 * [[Yemen]]
 * [[Zambia]]
 * [[Zimbabwe]]
+# Countries we dont want info on:
+* Afghanistan
