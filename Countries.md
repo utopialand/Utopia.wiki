@@ -33,7 +33,6 @@
 * [[Canada]]
 * [[Cape Verde]]
 * [[Cayman Islands]]
-* [[Central African Republic]]
 * [[Chad]]
 * [[Chile]]
 * [[China]]
@@ -81,9 +80,6 @@
 * [[Iceland]]
 * [[India]]
 * [[Indonesia]]
-* [[Iran]]
-* [[Iraq]]
-* [[Israel and the Occupied Territories]]
 * [[Italy]]
 * [[Ivory Coast (Cote d'Ivoire)]]
 * [[Jamaica]]
@@ -100,8 +96,6 @@
 * [[Latvia]]
 * [[Lebanon]]
 * [[Lesotho]]
-* [[Liberia]]
-* [[Libya]]
 * [[Liechtenstein]]
 * [[Lithuania]]
 * [[Luxembourg]]
@@ -116,7 +110,6 @@
 * [[Mauritania]]
 * [[Mauritius]]
 * [[Mayotte]]
-* [[Mexico]]
 * [[Moldova, Republic of]]
 * [[Monaco]]
 * [[Mongolia]]
@@ -124,7 +117,6 @@
 * [[Montserrat]]
 * [[Morocco]]
 * [[Mozambique]]
-* [[Myanmar/Burma]]
 * [[Namibia]]
 * [[Nepal]]
 * [[New Zealand]]
@@ -139,7 +131,6 @@
 * [[Papua New Guinea]]
 * [[Paraguay]]
 * [[Peru]]
-* [[Philippines]]
 * [[Poland]]
 * [[Portugal]]
 * [[Puerto Rico]]
@@ -164,15 +155,12 @@
 * [[Solomon Islands]]
 * [[Somalia]]
 * [[South Africa]]
-* [[South Sudan]]
 * [[Spain]]
 * [[Sri Lanka]]
-* [[Sudan]]
 * [[Suriname]]
 * [[Swaziland]]
 * [[Sweden]]
 * [[Switzerland]]
-* [[Syria]]
 * [[Tajikistan]]
 * [[Tanzania]]
 * [[Thailand]]
@@ -194,8 +182,20 @@
 * [[Vietnam]]
 * [[Virgin Islands (UK)]]
 * [[Virgin Islands (US)]]
-* [[Yemen]]
 * [[Zambia]]
 * [[Zimbabwe]]
-# Countries we dont want info on:
+# Countries we don't want info on:
 * Afghanistan
+* Iran
+* Iraq
+* Israel and the Occupied Territories
+* Yemen
+* Mexico
+* Syria
+* Myanmar/Burma
+* Liberia
+* Libya
+* Sudan
+* South Sudan
+* Central African Republic
+* Philippines
