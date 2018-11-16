@@ -1,14 +1,12 @@
-= Heading 1 =
-
-
-= Heading 1 =
-= Heading 1 =
-= Heading 1 =
+= Relevant Contact Info =
  Contact info for government officals who could approve land sale
 Name: email: phone: 
 
-# Constitution and/or Legal Provisions for Selling Land
+= Legal Process for Selling Land =
 
-# Notes
 
-# Communication history
+== Constitution ==
+
+== Notes == 
+
+== Communication history ==
