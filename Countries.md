@@ -87,8 +87,7 @@
 * [[Jordan]]
 * [[Kazakhstan]]
 * [[Kenya]]
-* [[Korea, Democratic Republic of (North Korea)]]
-* [[Korea, Republic of (South Korea)]]
+* [[South Korea]]
 * [[Kosovo]]
 * [[Kuwait]]
 * [[Kyrgyz Republic (Kyrgyzstan)]]
@@ -199,3 +198,4 @@
 * Sudan
 * South Sudan
 * Central African Republic
+* North Korea
