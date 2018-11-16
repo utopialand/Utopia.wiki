@@ -13,9 +13,9 @@
 Contact Person <br />
 '''Ms. Maria Luisa Clode''' <br />
 ''Secretário-Geral ASCR'' <br />
-Email direccao@ascr.pt <br />
-Telephone +351 217573381 <br />
-Website www.ascr.pt <br />
+Email: direccao@ascr.pt <br />
+Telephone: +351 217573381 <br />
+Website: www.ascr.pt <br />
 
 <u> '''Instituto dos Registos de Portugal''' </u> <br />
 
@@ -26,9 +26,9 @@ Website www.ascr.pt <br />
 Contact Person <br />
 '''Ms. Paula Galhardas''' <br />
 ''Registrar'' <br />
-Email paula.i.galhardas@irn.mj.pt <br />
-Telephone +351 213 506 860/69 <br />
-Website www.irn.mj.pt <br />
+Email: paula.i.galhardas@irn.mj.pt <br />
+Telephone: +351 213 506 860/69 <br />
+Website: www.irn.mj.pt <br />
 
 
 
