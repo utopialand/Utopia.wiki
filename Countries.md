@@ -131,6 +131,7 @@
 * [[Papua New Guinea]]
 * [[Paraguay]]
 * [[Peru]]
+* [[Philippines]]
 * [[Poland]]
 * [[Portugal]]
 * [[Puerto Rico]]
@@ -198,4 +199,3 @@
 * Sudan
 * South Sudan
 * Central African Republic
-* Philippines
