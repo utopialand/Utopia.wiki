@@ -1,4 +1,4 @@
 Welcome to the Utopia wiki!
 
 
-[Countries]
+[[Countries]]
