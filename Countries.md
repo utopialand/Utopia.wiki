@@ -9,6 +9,8 @@
 * [[Marshall Islands]]
 * [[Kiribati]]
 * [[Federated States of Micronesia]]
+* [[Sao Tome and Principe]]
+
 
 # Longer List
 * [[Albania]]
@@ -153,7 +155,6 @@
 * [[Saint Lucia]]
 * [[Saint Vincent and the Grenadines]]
 * [[Samoa]]
-* [[Sao Tome and Principe]]
 * [[Senegal]]
 * [[Serbia]]
 * [[Seychelles]]
