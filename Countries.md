@@ -11,7 +11,7 @@
 * [[Kiribati]]
 * [[Federated States of Micronesia]]
 * [[Sao Tome and Principe]]
-
+* [[Comoros]]
 
 # Longer List
 * [[Albania]]
@@ -52,7 +52,6 @@
 * [[China]]
 * [[China - Hong Kong / Macau]]
 * [[Colombia]]
-* [[Comoros]]
 * [[Congo]]
 * [[Congo, Democratic Republic of (DRC)]]
 * [[Costa Rica]]
