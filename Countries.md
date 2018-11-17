@@ -4,6 +4,7 @@
 * [[Bahamas]]
 * [[Solomon Islands]]
 * [[Palau]]
+* [[Tuvalu]]
 
 # Longer List
 * [[Albania]]
