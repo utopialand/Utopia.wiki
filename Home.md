@@ -1,4 +1,3 @@
 Welcome to the Utopia wiki!
 
-
-[[Countries]]
+See the sidebar for the shortlist of countries we're talking to.  Or view the full list [[Countries]]
