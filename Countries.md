@@ -8,6 +8,7 @@
 * [[Turks & Caicos Islands]]
 * [[Marshall Islands]]
 * [[Kiribati]]
+* [[Federated States of Micronesia]]
 
 # Longer List
 * [[Albania]]
