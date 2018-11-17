@@ -1,3 +1,9 @@
+# Shortlist
+* [[Haiti]]
+* [[Nauru]]
+* [[Bahamas]]
+* [[Solomon Islands]]
+
 
 * [[Albania]]
 * [[Algeria]]
@@ -10,7 +16,6 @@
 * [[Australia]]
 * [[Austria]]
 * [[Azerbaijan]]
-* [[Bahamas]]
 * [[Bahrain]]
 * [[Bangladesh]]
 * [[Barbados]]
@@ -74,7 +79,6 @@
 * [[Guinea]]
 * [[Guinea-Bissau]]
 * [[Guyana]]
-* [[Haiti]]
 * [[Honduras]]
 * [[Hungary]]
 * [[Iceland]]
@@ -117,7 +121,6 @@
 * [[Morocco]]
 * [[Mozambique]]
 * [[Namibia]]
-* [[Nauru]]
 * [[Nepal]]
 * [[New Zealand]]
 * [[Nicaragua]]
@@ -152,7 +155,6 @@
 * [[Singapore]]
 * [[Slovak Republic (Slovakia)]]
 * [[Slovenia]]
-* [[Solomon Islands]]
 * [[Somalia]]
 * [[South Africa]]
 * [[Spain]]
