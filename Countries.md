@@ -3,6 +3,7 @@
 * [[Nauru]]
 * [[Bahamas]]
 * [[Solomon Islands]]
+* [[Palau]]
 
 # Longer List
 * [[Albania]]
