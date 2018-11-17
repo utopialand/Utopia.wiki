@@ -5,6 +5,7 @@
 * [[Solomon Islands]]
 * [[Palau]]
 * [[Tuvalu]]
+* [[Turks & Caicos Islands]]
 
 # Longer List
 * [[Albania]]
@@ -175,7 +176,6 @@
 * [[Tunisia]]
 * [[Turkey]]
 * [[Turkmenistan]]
-* [[Turks & Caicos Islands]]
 * [[Uganda]]
 * [[Ukraine]]
 * [[United Arab Emirates]]
