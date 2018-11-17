@@ -1,4 +1,21 @@
-
+{| class="wikitable sortable"
+|-
+! name
+! data
+! more data
+|-
+| cats
+| 273
+| 53
+|-
+| dogs
+| 65
+| 8,492
+|-
+| mice
+| 1,649
+| 548
+|}
 
 # Other Countries
 * [[Albania]]
