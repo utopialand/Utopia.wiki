@@ -1,19 +1,6 @@
-# Shortlist
-* [[Tonga]]
-* [[Haiti]]
-* [[Nauru]]
-* [[Bahamas]]
-* [[Solomon Islands]]
-* [[Palau]]
-* [[Tuvalu]]
-* [[Turks & Caicos Islands]]
-* [[Marshall Islands]]
-* [[Kiribati]]
-* [[Federated States of Micronesia]]
-* [[Sao Tome and Principe]]
-* [[Comoros]]
 
-# Longer List
+
+# Other Countries
 * [[Albania]]
 * [[Algeria]]
 * [[Andorra]]
