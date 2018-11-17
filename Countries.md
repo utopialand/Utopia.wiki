@@ -7,6 +7,7 @@
 * [[Tuvalu]]
 * [[Turks & Caicos Islands]]
 * [[Marshall Islands]]
+* [[Kiribati]]
 
 # Longer List
 * [[Albania]]
