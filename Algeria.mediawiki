@@ -1,4 +1,6 @@
-'''[https://en.wikipedia.org/wiki/Algeria View ALGERIA on Wikipedia]'''
+'''[https://en.wikipedia.org/wiki/Algeria View ALGERIA on Wikipedia]''' <br />
+<img src="https://anuntoldstoryblog.files.wordpress.com/2016/03/alge-mmap-md.png?w=816" alt="Algeria Map" height="42" width="42">
+
 
 = Relevant Contact Info =
 ----
@@ -9,6 +11,10 @@ Fax :    (213) 23 25 38 13 <br />
 E-Mail : info@conseil-constitutionnel.dz <br />
 
 = Legal Process for Selling Land =
+
+: Secured interests in property are generally recognized and enforceable, but court proceedings can be lengthy and results unpredictable. Most real property in Algeria remains in government hands, and controversy over the years has resulted in conflicting claims for real estate titles, which has made purchasing and financing real estate difficult. Several business contacts have reported significant difficulty in obtaining land from the GoA to develop new industrial activities.
+
+: Property sales are subject to registration at the tax inspection and publication office at the Mortgage Register Center and are part of the public record of that agency. All property contracts must go through a notary
 
 
 = Constitution =
