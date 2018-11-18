@@ -7,10 +7,10 @@
 * Fax: (680) 767-2424
 
 # STATES OF PALAU
-* Aimeliik State Government
-PO Box 458
-Aimeliik, Palau 96940
-Telefax: (680) 544-2967
-Email: asgov@palaunet.com
-Legislature:(680) 544-2000
-Public Land Authority:(680) 544-2968
+## Aimeliik State Government
+::: PO Box 458
+::: Aimeliik, Palau 96940
+::: Telefax: (680) 544-2967
+::: Email: asgov@palaunet.com
+::: Legislature:(680) 544-2000
+::: Public Land Authority:(680) 544-2968
