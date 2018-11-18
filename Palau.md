@@ -6,6 +6,13 @@
 * Phone: (680) 767-2403
 * Fax: (680) 767-2424
 
+*Bureau of Foreign Affairs
+** Jeffrey Antol, Director
+** Tel:(680) 767-2408/2490 or (680) 488-1189
+** Fax:(680) 767-3680 or (680) 488-3681
+** E-mail: bfat.mos@palaugov.org
+** E-mail: jantol.mos@palaugov.org
+
 # STATES OF PALAU
 ## Aimeliik State Government
 * PO Box 458
@@ -25,7 +32,7 @@
 * P.O. Box 9065
 * Koror, Palau 96940
 * E-mail: angaurstate@palaunet.com
-*State Office (Koror): Phone: (680) 488-5282 / Fax: (680) 488-3858
+* State Office (Koror): Phone: (680) 488-5282 / Fax: (680) 488-3858
 * State Office (Angaur): Phone: (680) 277-2967
 * Legislature:(680) 277-1001
 ## Hatohobei State Government
@@ -45,3 +52,90 @@
 * Web: www.kororstategov.com
 * Administration & Legal Counsel: Tel: (680) 488-2576/2439 / Fax: (680) 488-2862
 * E-mail: adm@kororstate.org
+## Melekeok State Government
+* P.O. Box 6042
+* Melekeok, Palau 96940
+* Governor:(680) 654-2728
+* State Office: Koror:(680) 488-2728
+* Melekeok:(680) 654-2967
+* Fax:(680) 654-1417
+## Ngaraard State Government
+* P.O. Box 6026
+* Koror, Palau 96940
+* State Office:(680) 824-1320
+* Koror: (680) 488-1320/4490 / 
+* Fax: (680) 488-4855
+## Ngarchelong State Government
+* P.O. Box 1504
+* Ngarchelong, Palau 96940
+* Tel: (680) 488-2871/6564 / Fax: (680) 488-3966
+* E-mail: ngerch@palaunet.com
+## Ngardmau State Government
+* P.O. Box 6015
+* Koror, Palau 96940
+* E-mail: governor.office.ngardmau@palaunet.com
+* State Office: Koror Tel: (680) 488-1401
+* Ngardmau Tel: (680) 747-2967
+* Fax: (680) 488-6805
+## Ngatpang State Government
+* Ngatpang, Palau 96940
+* E-mail: NSPLA@palaunet.com
+* Governor: (680) 535-1040
+* State Office: (680) 535-2967/1010 / Fax: (680) 535-6810
+## Ngiwal State Government
+* P.O. Box 10288
+* Ngiwal, Palau 96940
+* Tel: (680) 679-1021
+##  Ngchesar State Government
+* P.O. Box 6025
+* Koror, Palau 96940
+* E-mail: ngsgov@palaunet.com
+* Governor:(680) 488-5881
+* State Office: Tel: (680) 488-2636/2967/ Fax: (680) 488-6111
+## Ngeremlengui State Government
+* P.O. Box 458
+* Koror, Palau 96940
+* Tel: (680) 733-2967/1070 / Fax: (680) 733-1073
+* Governor: (680) 277-2967
+## Peleliu State Government
+* P.O. Box 6035
+* Koror, Palau 96940
+* Koror Tel: (680) 488-1817
+* Peleliu State Office: (680) 345-2967/1001
+## Sonsorol State Government
+* P.O. Box 1077
+* Koror, Palau 96940
+* Tel: (680) 488-1237/0692 / Fax: (680) 488-5501
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
