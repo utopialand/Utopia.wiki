@@ -1,6 +1,134 @@
-Competent administration: National Directorate of Author’s Right Office  Ministry of Justice and Human Rights 
-Web site address:http://www.jus.gov.ar/tramites-y-servicios/derecho-de-autor
- Address:Calle Dr. Mariano Moreno 1228  Ciudad Autónoma de Buenos Aires  C1091AAZ  Buenos Aires   
-Telephone:(54 11) 4124 7200  (54 11) ) 4124 7210 (Secretaría de la Dirección) 
-E-mail address: gschotz@jus.gov.ar 
-Title and name of head: National Director/Director Nacional: Professor Gustavo Schötz
+'''[https://en.wikipedia.org/wiki/Argentina View ARGENTINA on Wikipedia]'''
+<br />
+<img src="https://www.impresamia.com/wp-content/uploads/2016/05/arge-MMAP-md-1.png" alt="Albania Map" height="42" width="42">
+
+= Relevant Contact Info =
+----
+
+<u> '''National Directorate of Author’s Right Office''' </u> <br /> <br />
+'''Professor Gustavo Schötz'''<br />
+''National Director/Director Nacional''<br />
+Email: gschotz@jus.gov.ar <br />
+Telephone: <br />
+(54 11) 4124 7200 <br /> (54 11) ) 4124 7210 (Secretaría de la Dirección) <br />
+Website: www.com <br />
+
+
+= Legal Process for Selling Land =
+
+'''GENERAL PRINCIPLES''' <br /> <br />
+
+: Any transfer of real estate located in Argentina must be instrumented in the form of a public deed before an Argentine notary public. In addition, to produce legal effects against third parties, the transfer must be registered with the Real Estate Property Registry (the “Registry”) of the jurisdiction where the real estate is located. The Registry of each jurisdiction keeps a separate record for each piece of real estate. The record shows the history of the property and its current status, containing information such as the owner(s), attachments, mortgages, easements, other encumbrances, and any other “real right” affecting the real estate. <br /> 
+
+: It is typical, but not legally necessary, for parties to execute a private contract before closing the transaction. This preliminary contract sets forth the parties’ intention to buy and sell the real estate, the date of the closing (that is, the date on which the public deed of transfer is to be executed), any conditions precedent to the closing, the designation of the notary public before whom the closing will take place, and other miscellaneous provisions. Also, the buyer typically advances a proportion of the price, usually around 25 per cent, upon execution of the preliminary contract. Real estate may be purchased using local currency, US dollars or any other foreign currency. <br /> 
+
+: As indicated above, the transfer document must be executed before (or protocolised with) a notary public. The notary public is customarily appointed by the purchaser. To authorise the transfer document, the notary public must have previously secured a certificate from the Registry regarding the legal status of the real estate. The effective term of this certificate is generally 60 days, within which the parties must execute the public deed of transfer and the notary public must submit it to the Registry to register the transfer. The Registry’s record of the real estate for certain purposes is “blocked” during this 60-day term following the issuance of the certificate on the formal request of the notary public. This is why deeds of transfer are generally granted within this term. <br />
+
+: The notary public must verify that all taxes and contributions imposed on the real estate are totally paid as of the date of the closing. If the seller does not have perfect title to the real estate, and/or if the real estate is not free from any attachment and/or encumbrance (as advised by the Registry), the notary public must inform the parties before execution of the deed of transfer. Equivalents of US title insurance or mechanics liens are not available in Argentina. Where financing of the price is agreed, a mortgage may be imposed on the real estate to guarantee repayment. <br />
+
+: Purchases of Argentine real estate involve a number of taxes and associated expenses. Briefly they are: <br />
+
+# a local documentary tax (stamp tax) which varies depending on the jurisdiction where the real estate is located and generally ranges between 1.5 to 4 per cent of the purchase price. Generally, the buyer and the seller bear the stamp tax equally. Stamp tax is payable upon execution of the preliminary contract and/or the public deed of transfer
+
+# notary public’s fees: 1 to 2 per cent of the purchase price (usually negotiated)
+
+# real estate broker’s fees, if any: generally 4 per cent of the purchase price (usually negotiated)
+
+# other fees and expenses, which depend on the purchase price but would not usually exceed 2 per cent of it.
+
+: In general, real estate transfers are not subject to VAT. However, VAT is applicable on construction activities carried on within real estate property and the transfer of such construction at the rate of 21 per cent, or 10.5 per cent in some cases. Exemptions may apply depending on the construction’s purpose and ownership term. <br /><br />
+
+'''EXCHANGE CONTROL REGULATIONS''' <br /><br />
+
+: Argentina has put in place certain exchange control regulations that have recently been developed further, and we may expect more changes in the near future. As a general principle, according to applicable local Central Bank regulations and as a general reference, 30 per cent of the monies to be transferred into Argentina shall be immobilised in a 365-day deposit with a local financial entity. Moreover, and as a point of general reference, all monies transferred into Argentina shall have to be in the country for at least a 365-day term, starting from the date of their settlement in the local foreign exchange market. The deposit of 30 per cent of the incoming funds will not bear any interest and should be made in US dollars (however, it is worth mentioning that foreign currency entering into Argentina shall first be converted into pesos and reconverted into US dollars for the amount of the deposit, with the consequential loss of differential currency sale/purchase rate). Furthermore, the deposit may not be used as collateral to secure other transactions. <br />
+
+: In the specific case of real estate transactions, according to a specific regulatory exemption, foreign currency flowing into the local foreign exchange market shall be exempted from the 30 per cent deposit obligation, provided that such transfer is related to a non-resident direct investment applied to purchasing real estate if the funds are settled simultaneously to the signing of the public deed of transfer. However, as mentioned above, the foreign currency entering into Argentina shall first be converted into pesos and reconversion into foreign currency may not be allowed due to recent controls imposed on the acquisition of foreign currency. These restrictions have, in practice, made these transactions more complex and a thorough analysis should be made in each case of the applicable scenario and legal framework. <br />
+
+: The transfer of monies abroad is also subject to a regulatory framework which provides that a non-resident will be able to purchase foreign currency and transfer it abroad if such monies are related to the definite liquidation of the non-resident direct investment in the country in the non-financial private sector. <br /><br />
+
+'''SECURITY AREAS''' <br /><br />
+
+: This had been an exception to the generally permissive rules and Argentina has historically requested prior approval of a foreign investment in the cases relating to security areas.
+
+: A “security area” includes all of those areas along the border, either terrestrial or maritime, and an area around military or civil buildings which are considered important for the sake of the country’s defence. The width may vary as determined by the government. There are specific descriptions for each province described in a government decree.
+
+: The identity and status of the purchaser is important because the requirements vary.
+
+: In these cases the foreign investor needs to complete and file a preliminary authorisation. To do this there are several forms that should be completed. The forms request general information on the person or entity purchasing the piece of land, a description of the piece of land itself and the activity to be developed. Also, in the case of a legal entity, an investment plan should be filed. Securing these permits has become a long and cumbersome process which may delay any investment. Therefore, this issue needs to be analysed in detail upon making any decision involving real estate located within a security area. <br /><br />
+
+'''RURAL LAND''' <br /><br />
+
+: Finally, a new restriction has been passed that restricts the acquisition and possession of rural land by foreigners, as defined in Law 26,737. The Law was passed last December, 2011, and partially ruled after that. No acquired rights shall be affected.
+
+: It shall apply to all foreign individuals (whether or not they have a real domicile in Argentina) and to legal entities (organised in Argentina or not, in which more than 51 per cent belongs to foreign individuals or legal entities), that either directly or through someone else acquire land (rural land is defined as any land located beyond the urban areas) for the use or production of forestry, agriculture, tourism and any industries or destiny.
+
+: The reference made to foreign ownership affects mainly the following: either foreign individuals residing or not in Argentina, or legal entities in which 51 per cent of its corporate capital belongs to foreigners. The latter includes:
+
+# legal entities either related or controlled in a percentage higher than 25 per cent, or with enough votes to prevail in the decisions;
+
+# foreign legal entities that own more than 25 per cent of other legal entities;
+
+# foreign individuals or legal entities that even without being registered as shareholders, act as such; and
+
+# transfers through a trust where beneficiaries are foreigners in a percentage higher than the above-mentioned ones, etc.
+
+: There have been some debates in relation to several paragraphs of the Law that have yet to be definitely settled.
+
+: A maximum 15 per cent of Argentine rural areas may be owned by foreigners. Foreigners (individuals or legal entities) of the same nationality may not own more than 30 per cent of the percentage mentioned above. The way in which the above-mentioned percentages must be calculated is still uncertain.
+
+: The land owned by one foreign owner shall not exceed 1,000 hectares in total, regardless of its location.
+
+: Foreigners, as this term is defined by the Law, cannot purchase rural land if it contains any kind of permanent water within the land or at any border.
+
+: A Registry of National Rural Land was created (a survey is being carried out to determine cadastral situation of rural land and ownership). As a condition precedent to acquiring rural land, a certificate should be obtained. At the time of writing, the above-mentioned certificates are not being issued.
+
+: The Law has many open issues and lacks definition on certain aspects. All these issues are under analysis and the transfer of rural land is at present still waiting for a clear definition of parameters and interpretations
+
+= Restrictions on ownership = 
+: Argentina’s Act 26,737, enacted in 2011, restricts foreign ownership of rural real estate. The restrictions imposed by Act 26,737 are relevant for any project that involves acquisition of rural land in Argentina. 
+
+: The Act imposes several limitations. Under the Act and its applicable amendments, foreign ownership is defined as any acquisition, transfer of ownership or possession rights, whatever the type or name granted by the parties or duration of the same, in favor of a series of points, set forth below. <br />
+
+#Natural foreign persons, whether or not they have an actual home in Argentina
+#Legal persons in cases when more than 51 percent of the share capital is owned by foreign individuals <br /><br />
+: Natural foreign persons or foreign companies that, although they do not formally evidence a participation right in any company, for practical purposes act within such company as if they were de facto partners
+#Legal persons in cases when foreign entities hold greater than 25 percent of the capital or the number of votes required to form the social will
+#Companies that have issued bonds or debentures convertible into shares representing more than 25 percent of the share capital, when their holders are foreigners
+#Trusts whose beneficiaries are individuals or foreign legal persons holding higher than 51percent and 25 percent, respectively, of the trust. <br /> <br />
+: In several provinces the total foreign ownership of rural lands exceeded 10 percent (for example, Misiones 12.62 percent, Salta 11.9 percent, Corrientes 10.78 percent, San Juan 10.81 percent).
+
+: Furthermore, because Act 26,737 regulates matters of public policy, its provisions cannot be altered by provisions or agreements between individuals.
+
+: In that sense, the enforcement authority – the National Register of Rural Lands – is empowered to examine any relevant legal activity and determine its real nature, without being subject to the form or qualification that the parties granted to such act (that is, substance takes precedence over form). This attribution of joint and several liability to those who are defined as “participants” will impact heavily on notaries’ duty of care to fulfill in the granting of any deed which transfers or modifies rights over rural lands, as well as the precautions lawyers shall observe when drafting contracts for the transfer of shareholdings in companies owning rural land.
+
+: Act 26,737’s restrictions have been controversial in Argentina because they represent a departure from the historical and constitutional tradition of equality between domestic and foreigner investors. In July 2016, the Macri Administration relaxed certain of these restrictions as a part of its broader efforts to promote foreign investment in Argentina.  For example:
+
+: '''Industrial use.''' Rural land zoned as industrial, including industrial parks, is excluded from the 1,000 hectare individual limitation (direct or indirectly) and will not be counted as a part of the total land owned by foreigners for purposes of restrictions imposed by the Act. <br />
+
+: '''Modification of the cadastral registration at the municipal level.''' In general, municipalities are the authorities that modify the cadastral registration of land. The Act only applies to rural land; any other land (urban, non-urban, semi-urban, industrial, semi-industrial) is excluded from the restrictions imposed by Act 26,737. <br />
+
+: '''Lease.''' A lease of rural land with an option to purchase is not an ownership acquisition. Therefore, the Act is not applicable. <br />
+
+: '''Usufruct and surface rights.''' Usufructs and surface rights are exempted from the restrictions included in the Act.
+
+: '''Minority stock ownership.''' The revisions by the Macri Administration narrow the group of companies that are considered foreign owners. A company with foreign ownership not exceeding 50 percent (an increase from the original 25% limit) is not a foreign company and is excluded from the restrictions imposed by the Act.
+In sum, foreigners embarking on projects in Argentina that involve use of rural land must consider the issues mentioned above.
+<br /><br />
+ 
+
+Please do not hesitate to contact the author at Richards, Cardinal, Tutzer, Zabala & Zaefferer s.c. –Abogados-, an independent law firm in Argentina, www.rctzz.com.ar for further information at navarro@rctzz.com.ar.
+
+Damián Navarro, Partner in Richards, Cardinal, Tützer, Zabala & Zaefferer’s Administrative Law and Economic Regulations practices.
+
+= Constitution =
+
+= Notes =
+
+= Communication history =
+
+
+
+
+<img src="https://lonelyplanetimages.imgix.net/a/g/hi/t/4c410251e0146b2edd2b8b1d64a02047-buenos-aires.jpg?sharp=10&vib=20&w=1200" alt="Albania Map" height="42" width="42">
+
+source: https://www.google.com.ph/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwi00ODvht3eAhVIA4gKHeNZCXIQjRx6BAgBEAU&url=https%3A%2F%2Fwww.lonelyplanet.com%2Fargentina%2Fbuenos-aires&psig=AOvVaw0UFP4_tfnMtZcKK2Q5uk8n&ust=1542599971244335
