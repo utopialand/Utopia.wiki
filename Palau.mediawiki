@@ -1,3 +1,7 @@
+'''[https://en.wikipedia.org/wiki/Palau View PALAU on Wikipedia]'''
+<br />
+<img src="http://www.mappery.com/maps/Palau-Map.png" alt="Palau Map" height="22" width="22">
+
 = About Palau =
 
 :Palau has a constitutional government in free association with the United States. The Compact of Free Association was entered into with the United States on October 1, 1994, also marking Palau’s independence.<br /> 
