@@ -16,5 +16,5 @@
 * [[Navassa Island]]
 * [[British Indian Ocean Territory]]
 * [[Christmas Island]]
-
+* [[Easter Island]]
 **[[Other Countries|Countries]]**
