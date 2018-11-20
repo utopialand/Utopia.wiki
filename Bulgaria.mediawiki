@@ -1,6 +1,7 @@
 '''[https://en.wikipedia.org/wiki/Bulgaria View BULGARIA on Wikipedia]''' <br />
 Capital: Sofia <br />
-Official: Bulgarian
+Official: Bulgarian 
+<br /><br />
 <img src="https://www.roughguides.com/wp-content/uploads/2015/04/area-map-of-Bulgaria.png" alt="#" height="42" width="42">
 
 = Relevant Contact Info =
