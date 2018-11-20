@@ -14,5 +14,6 @@
 * [[Comoros]]
 * [[Cocos (Keeling) Islands]]
 * [[Navassa Island]]
+* [[British Indian Ocean Territory]]
 
 **[[Other Countries|Countries]]**
