@@ -12,5 +12,6 @@
 * [[Federated States of Micronesia]]
 * [[Sao Tome and Principe]]
 * [[Comoros]]
+* [[Cocos (Keeling) Islands]]
 
 **[[Other Countries|Countries]]**
