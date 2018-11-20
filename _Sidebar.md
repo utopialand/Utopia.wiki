@@ -17,6 +17,7 @@
 * [[British Indian Ocean Territory]]
 * [[Christmas Island]]
 * [[Easter Island]]
+* [[Falkland Islands]]
 
 
 
