@@ -15,5 +15,6 @@
 * [[Cocos (Keeling) Islands]]
 * [[Navassa Island]]
 * [[British Indian Ocean Territory]]
+* [[Christmas Island]]
 
 **[[Other Countries|Countries]]**
