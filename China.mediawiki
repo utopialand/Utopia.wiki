@@ -1,6 +1,6 @@
 '''[https://en.wikipedia.org/wiki/China View CHINA on Wikipedia]''' <br />
 Capital: Beijing <br />
-Official Language: Standard Chinese
+Official Language: Standard Chinese <br /><br />
 <img src="https://www.chinadiscovery.com/assets/images/travel-guide/maps/china-city-map.jpg" alt="#" height="42" width="42">
 
 = Relevant Contact Info =
