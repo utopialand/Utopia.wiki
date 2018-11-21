@@ -1,16 +1,14 @@
-''' Papua New Guinea''' <br />
-'''[https://en.wikipedia.org/wiki/Papua_New_Guinea View on Wikipedia]'''
+'''[https://en.wikipedia.org/wiki/Papua_New_Guinea View on Wikipedia]'''<br />
+<img src="https://islandculturearchivalsupport.files.wordpress.com/2012/12/papua-new-guinea-map-political.jpg" alt="Papua New Guinea Map" height="42" width="42">
 
 = Relevant Contact Info =
 ----
 
-<u> '''Ministry of Lands & Physical Planning''' </u> <br />
-
+'''Ministry of Lands & Physical Planning''' <br />
 
 '''Hon. Justin Tkatchenko, MP''' <br />
 ''Minister for Lands and Physical Planning''<br />
 
-Contact <br /> <br />
 '''Steno Secretary''' <br />
 Telephone: (+675) 301 3206  <br />          
 Fax: (+675) 301 3205  <br />                  
@@ -25,6 +23,8 @@ Email: firompam@lands.gov.pg <br />
 [[http://lands.gov.pg/Contact_Us/index.html]]
 
 = Legal Process for Selling Land =
+
+
 
 
 = Constitution =
