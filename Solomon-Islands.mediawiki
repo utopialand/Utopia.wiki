@@ -1,14 +1,61 @@
-http://www.parliament.gov.sb/index.php?q=node/134
-https://dlca.logcluster.org/display/public/DLCA/4.1+Solomon+Islands+Government+Contact+List
+
+'''[https://en.wikipedia.org/wiki/Solomon_Islands View SOLOMON ISLANDS on Wikipedia]'''
+<br />
+<img src="https://www.cia.gov/library/publications/the-world-factbook/graphics/maps/bp-map.gif" alt="Solomon Islands Map" height="42" width="42">
+
+= About Solomon Islands =
+:Solomon Islands, country in the southwestern Pacific Ocean. It consists of a double chain of volcanic islands and coral atolls in Melanesia. The country comprises most of the Solomons chain, with the exception of Buka and Bougainville, two islands at the northwestern end that form an autonomous region of Papua New Guinea.<br />
+:Once a British protectorate, Solomon Islands achieved independence as a republic in 1978. Honiara, on the north coast of Guadalcanal Island, is Solomon Islands’ capital and largest city.<br />
 
 
-National Parliament of Solomon Islands
-P.O.BOX G19
-Vavaya Ridge
-Honiara
-Solomon Islands
 
-Telephone: +677 28520/ 23424
 
-Fax: +677 24272
+= Contact Information =
+----
+'''Hon. Rick Houenipwela'''<br />
+''Prime Minister of Solomon Islands''<br />
+National Parliament of Solomon Islands<br />
+P.O.BOX G19<br />
+Vavaya Ridge<br />
+Honiara<br />
+Solomon Islands<br />
+Telephone: +677 28520/ 23424<br />
+Fax: +677 24272<br />
+
+= Land & Forest Resource Law & Tenure = <br />
+'''Land tenure'''<br />
+:The majority of land in Solomon Islands (86%) is held under customary tenure, whilst the remaining 14% is alienated land (Corrin, 2012).  Most forest area is found on customary land.<br />
+
+'''Alienated land'''<br /><br />
+:There is no freehold title in Solomon Islands.  Land can only be held as perpetual estate (restricted to Solomon Islanders), fixed-term estate (not exceeding 75 years), or leasehold (Land and Titles Act, s.112, 113, and Part XI).   Land can only be converted from customary (tribal) land by selling or leasing it to the Commissioner of Lands or a Provincial Assembly (Part V).<br />
+
+'''Customary land'''<br /><br />
+:The system of customary (tribal) land tenure has been preserved since Independence.  The law provides that customary land is to be occupied, used and disposed of in accordance with current customary usage (s. 239(1), Land and Titles Act).  As there is no system which allows for customary land to be surveyed and registered, it is often very difficult for outsiders to identify land boundaries and to identify who ‘owns’ the customary land. Land disputes are common.<br />
+
+:Customary land in Solomon Islands is held communally, by a tribe, which includes a clan or line of descendants.  There may often be no single landowner group.  More often, there are multiple groups which hold multi-layered rights to ownership and use of land and forest (Corrin, 2012 p. 27-28).<br />
+
+:To emphasize the communal nature of land tenure under customary law, the Solomon Islands Law Reform Commission has recently recommended that all legislation dealing with land should be amended to use the term “tribal land” rather than “customary land”, and that existing legislative frameworks be amended to formally recognise tribal ownership of tribal land (SICLRC, 2012 p. 18-20).<br />
+
+'''Restrictions on transfer and dealing in customary land'''<br /><br />
+:There are very strong legal restrictions under the land law which restrict how customary land can be dealt with and disposed of.  Only a Solomon Islander can ‘own’ customary land and interests in customary land (Land and Titles Act , s. 241).  Land (and interests in land) can only be transferred between Solomon Islanders according to custom, and any contract or agreement that purports to transfer land or affect an interest in customary land outside custom (e.g. to a non-Solomon Islander) can be declared void by the courts (ss. 240, 241). <br />
+
+:In the context of REDD+, this provision could restrict the way in which contracts or emission reduction agreements between customary landowners and third parties (such as the government or a foreigner) can be made if the contract/agreement seeks to restrict the manner in which the land can or cannot be used or if the contract/agreement purports to dispose of carbon rights (Corrin 2012:25).  Ordinarily, the granting of timber rights over customary land to a third party would also breach the prohibition on disposing of customary interest in land, but this is permitted because of a specific exemption under the Forest Resources and Timber Utilisation Act (s. 43).<br />
+
+:The only way that land or interests in land can be transferred outside custom are through compulsory acquisition by the government for a public purpose (s. 71), or by leasing the land to the Commissioner of Lands or a Provincial Assembly (s. 60), after which it is then registered as a perpetual estate.  Because of the risks to tribal groups of converting customary land tenure, and the time and cost involved, REDD+ activities which rely on this approach are unlikely to be acceptable to customary landowners.<br />
+
+= Notes =
+Source: http://www.reddplussolomonislands.gov.sb/index.php/resources/related-legislation/land-forest-resource-law-tenure.html
+
+
+
+
+
+
+
+
+
+
+
+
+
 
