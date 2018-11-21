@@ -1,7 +1,7 @@
 '''[https://en.wikipedia.org/wiki/Republic_of_the_Congo View REPUBLIC OF CONGO on Wikipedia]''' <br />
 Capital: Brazzaville <br />
-Official Language: French
-Recognised regional languages: Kituba, Kikongo, and Lingala
+Official Language: French <br />
+Recognised regional languages: Kituba, Kikongo, and Lingala <br /><br />
 <img src="https://www.nationsonline.org/maps/congo-administrative-map.jpg" alt="Republic of Congo" height="42" width="42">
 
 = Relevant Contact Info =
