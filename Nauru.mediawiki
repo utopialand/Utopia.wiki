@@ -2,7 +2,7 @@
 <br />
 <img src="https://www.diplomatie.gouv.fr/IMG/gif/NAURU.gif" alt="Nauru Map" height="22" width="22">
 
-= Contact Info =
+= Contact Information =
 ----
 '''Office of the President'''<br /> <br />
 '''Hon. Baron Divavesi Waqa, M.P.'''<br />
