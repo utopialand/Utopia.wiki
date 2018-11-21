@@ -6,9 +6,7 @@
 = About Solomon Islands =
 :Solomon Islands, country in the southwestern Pacific Ocean. It consists of a double chain of volcanic islands and coral atolls in Melanesia. The country comprises most of the Solomons chain, with the exception of Buka and Bougainville, two islands at the northwestern end that form an autonomous region of Papua New Guinea.<br />
 :Once a British protectorate, Solomon Islands achieved independence as a republic in 1978. Honiara, on the north coast of Guadalcanal Island, is Solomon Islands’ capital and largest city.<br />
-
-
-
+:The main islands of the group are large and rugged, rising to 7,644 feet (2,330 metres) at Mount Popomanaseu on Guadalcanal. They lie in two parallel chains running northwest-southeast: the southern chain includes Vella Lavella, the New Georgia Islands, Savo, and Guadalcanal; the northern, Choiseul, Santa Isabel, and Malaita. The chains converge on San Cristobal (Makira Island). The Santa Cruz Islands are a group of small islands located some 345 miles (555 km) east of Guadalcanal; the largest island in the group is Nendö (also called Ndeni Island or Santa Cruz Island). Geologically, the Solomon Islands are part of the volcanic arc extending from New Ireland in Papua New Guinea to Vanuatu.<br />
 
 = Contact Information =
 ----
@@ -17,10 +15,15 @@
 National Parliament of Solomon Islands<br />
 P.O.BOX G19<br />
 Vavaya Ridge<br />
-Honiara<br />
-Solomon Islands<br />
+Honiara, Solomon Islands<br />
 Telephone: +677 28520/ 23424<br />
-Fax: +677 24272<br />
+Fax: +677 24272<br /><br />
+
+'''Ministry of Lands, Housing and Survey'''<br />
+P.O. Box G38<br />
+Hibiscus Avenue<br />
+Honiara, Solomon Islands<br />
+Telephone: (+677) 21511 (Land Center)
 
 = Land & Forest Resource Law & Tenure = 
 '''Land tenure'''<br />
