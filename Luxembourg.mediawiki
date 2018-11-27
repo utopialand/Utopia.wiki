@@ -1,5 +1,7 @@
-''' COUNTRY ''' <br />
-'''[https://en.wikipedia.org/wiki/Luxembourg View LUXEMBOURG on Wikipedia]'''
+'''[https://en.wikipedia.org/wiki/Luxembourg View LUXEMBOURG on Wikipedia]''' <br />
+Capital: Luxembourg City <br />
+Official Language: French, Luxembourgish and German <br /><br />
+<img src="https://www.mapsofworld.com/luxembourg/maps/luxembourg-map.jpg" alt="#" height="42" width="42">
 
 = Relevant Contact Info =
 ----
@@ -17,7 +19,12 @@ Website: www.aed.public.lu <br />
 
 
 = Constitution =
+[http://alliuris.com/fileadmin/herfurth/pdf/ALLC008-RealProperty-LX-en.pdf REAL PROPERTY RIGHTS]
 
 = Notes =
 
 = Communication history =
+
+----
+<img src="https://www.group-indigo.com/wp-content/uploads/2018/03/luxembourg.jpg" alt="#" height="42" width="42">
+Source: https://www.group-indigo.com/en/implantation/luxembourg/
