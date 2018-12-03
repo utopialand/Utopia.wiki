@@ -1,7 +1,7 @@
 Utopialand is a highly decentralized government running on EOS smart contracts.
 
 * [[Ambassadors]]
-* [[Countries]]
+* [[Locations Being Considered|Countries]]
 
 # Get Involved
 * [[Register Identity on Smart Contract]]
