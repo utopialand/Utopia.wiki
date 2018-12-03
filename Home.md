@@ -1,3 +1,6 @@
+# A BRAND NEW COUNTRY & GOVERNMENT
+100% OPEN SOURCE
+
 Utopialand is a highly decentralized government running on EOS smart contracts.
 
 * [[Ambassadors]]
