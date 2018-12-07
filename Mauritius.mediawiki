@@ -1,5 +1,5 @@
 '''[https://en.wikipedia.org/wiki/# View # on Wikipedia]''' <br />
-Capital: # <br />
+Capital: PORT LOUIS# <br />
 Official Language: # <br /><br />
 <img src="#" alt="#" height="42" width="42">
 
