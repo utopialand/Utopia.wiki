@@ -1,6 +1,6 @@
 '''[https://en.wikipedia.org/wiki/# View # on Wikipedia]''' <br />
-Capital: # <br />
-Official Language: # <br /><br />
+Capital: Nouakchott <br />
+Language: Arabic <br /><br />
 <img src="#" alt="#" height="42" width="42">
 
 = Relevant Contact Info =
