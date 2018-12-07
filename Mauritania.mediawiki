@@ -1,5 +1,5 @@
 '''[https://en.wikipedia.org/wiki/# View # on Wikipedia]''' <br />
-Capital: Nouakchott <br />
+Capital: NOUAKCHOTTNouakchott <br />
 Language: Arabic <br /><br />
 <img src="#" alt="#" height="42" width="42">
 
