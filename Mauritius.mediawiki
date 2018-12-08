@@ -1,19 +1,21 @@
-'''[https://en.wikipedia.org/wiki/# View # on Wikipedia]''' <br />
-Capital: PORT LOUIS# <br />
-Official Language: # <br /><br />
-<img src="#" alt="#" height="42" width="42">
+'''[https://en.wikipedia.org/wiki/Mauritius View Mauritius on Wikipedia]''' <br />
+Capital: PORT LOUIS <br />
+Official Language: English, French <br /><br />
+<img src="https://www.mapsofworld.com/mauritius/maps/mauritius-map.jpg" alt="#" height="42" width="42">
 
 = Relevant Contact Info =
 ----
 
-<u> '''D''' </u> <br /> <br />
+<u> '''Ministry of Foreign Affairs, Regional Integration and International Trade''' </u> <br /> <br />
+
+ Email: mfa@govmu.org
+ Tel.: (230) 405 2500
+ Fax  No: (230) 208 8087 / 212 6764
+ Address: 9th - 11th and 14th Floor, Newton Tower, Sir William Newton Street, Port Louis Republic of Mauritius 
+ http://foreign.govmu.org/English/Contact%20Us/Pages/default.aspx
+ http://www.govmu.org/English/GovernmentBodies/Pages/Ministries.aspx
 
 
-'''N''' <br />
-''P''<br />
-Email: E <br />
-Telephone: 1 <br />
-Website: W <br />
 
 = Legal Process for Selling Land =
 
@@ -26,15 +28,8 @@ Website: W <br />
 = Communication history =
 
 ----
-<img src="#" alt="#" height="42" width="42">
+<img src="https://brightcove04pmdo-a.akamaihd.net/5104226627001/5104226627001_5681916668001_5680600479001-vs.jpg?pubId=5104226627001&videoId=5680600479001" alt="#" height="42" width="42">
+Source: https://www.lonelyplanet.com/mauritius
 
 
-http://foreign.govmu.org/English/Contact%20Us/Pages/default.aspx
-http://www.govmu.org/English/GovernmentBodies/Pages/Ministries.aspx
 
-Ministry of Foreign Affairs, Regional Integration and International Trade
-
-Address: 9th - 11th and 14th Floor, Newton Tower, Sir William Newton Street, Port Louis Republic of Mauritius 
-Tel.: (230) 405 2500
-Fax  No: (230) 208 8087 / 212 6764
-Email: mfa@govmu.org
