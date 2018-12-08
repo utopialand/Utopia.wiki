@@ -1,8 +1,7 @@
 '''[https://en.wikipedia.org/wiki/Mayotte View Mayotte on Wikipedia]''' <br />
-Capital: # <br />
-Official Language: # <br /><br />
-<img src="https://www.mapsofworld.com/france/maps/mayotee-map.jpg
-" alt="#" height="42" width="42">
+Country: France <br />
+Official Language: French <br /><br />
+<img src="https://www.mapsofworld.com/france/maps/mayotee-map.jpg" alt="#" height="42" width="42">
 
 = Legal Process for Selling Land =
 
