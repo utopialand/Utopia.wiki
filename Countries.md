@@ -1,6 +1,7 @@
 Countries we are currently reaching out to to discuss purchase of sovereign territory or option to buy sovereign territory.
 
 # Shortlist
+* [[Fiji]]
 * [[Tonga]]
 * [[Haiti]]
 * [[Nauru]]
@@ -79,7 +80,6 @@ Countries we are currently reaching out to to discuss purchase of sovereign terr
 * [[Eritrea]]
 * [[Estonia]]
 * [[Ethiopia]]
-* [[Fiji]]
 * [[Finland]]
 * [[France]]
 * [[French Guiana]]
