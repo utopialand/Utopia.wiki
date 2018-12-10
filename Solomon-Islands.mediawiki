@@ -1,6 +1,8 @@
 
 '''[https://en.wikipedia.org/wiki/Solomon_Islands View SOLOMON ISLANDS on Wikipedia]'''
 <br />
+Capital: Honiara <br />
+Official: English <br /><br />
 <img src="https://www.cia.gov/library/publications/the-world-factbook/graphics/maps/bp-map.gif" alt="Solomon Islands Map" height="42" width="42">
 
 = About Solomon Islands =
@@ -48,6 +50,9 @@ Telephone: (+677) 21511 (Land Center)
 
 = Notes =
 Source: http://www.reddplussolomonislands.gov.sb/index.php/resources/related-legislation/land-forest-resource-law-tenure.html
+
+<img src="https://lonelyplanetimages.imgix.net/mastheads/68764837.jpg?sharp=10&vib=20&w=1200" alt="#" height="42" width="42">
+Source: https://www.google.com.ph/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjYkpn26ZXfAhWTWX0KHRCyCwgQjRx6BAgBEAU&url=https%3A%2F%2Fwww.lonelyplanet.com%2Fsolomon-islands&psig=AOvVaw2ktj_LhPdxT0zfkovet1OK&ust=1544550705691124
 
 
 
