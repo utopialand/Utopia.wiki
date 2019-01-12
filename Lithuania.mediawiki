@@ -5,6 +5,36 @@ Official Language: Lithuanian <br /><br />
 
 = Relevant Contact Info =
 ----
+"<u> '''Office of the President''' </u> <br />
+
+
+'''Dalia Grybauskaitė''' <br />
+''President of Lithuania''<br />
+Email: kanceliarija@president.lt  <br />
+Telephone: +370 706 64 154 <br />
+Website: https://www.lrp.lt/en/ <br />
+Address: S. Daukanto a. 3, LT-01122 Vilnius <br />"
+
+"<u> '''Office of the Government''' </u> <br />
+
+
+'''Algirdas Stončaitis''' <br />
+''Chancellor of the Government''<br />
+Email: algirdas.stoncaitis@lrv.lt <br />
+Telephone: +370 706 63974 <br />
+Website: http://lrv.lt/en/ <br />
+Address: Gedimino pr. 11, LT-01103 Vilnius, Lithuania <br />"
+
+"<u> '''Office of the Government''' </u> <br />
+
+
+'''Deividas Matulionis''' <br />
+''First Deputy Chancellor of the Government''<br />
+Email: deividas.matulionis@lrv.lt <br />
+Telephone: +370 706 63834 <br />
+Website: http://lrv.lt/en/ <br />
+Address: Gedimino pr. 11, LT-01103 Vilnius, Lithuania <br />"
+
 
 <u> '''State Enterprise Centre Of Registers Of Lithuania''' </u> <br />
 
