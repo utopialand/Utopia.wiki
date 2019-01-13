@@ -6,6 +6,37 @@ Official Language: Dhivehi <br /><br />
 = Relevant Contact Info =
 ----
 
+"<u> '''The President's Office''' </u> <br />
+
+
+'''Ibrahim Mohamed Solih''' <br />
+''President''<br />
+Email: info@presidencymaldives.gov.mv <br />
+Telephone:  (960) 332 3701 <br />
+Website: https://presidency.gov.mv <br />
+Address: Boduthakurufaanu Magu, Male' 20113
+Republic of Maldives <br />"
+
+"<u> '''Ministry of Foreign Affairs''' </u> <br />
+
+
+'''Abdulla Shahid''' <br />
+''Minister''<br />
+Email: minister[@]foreign.gov.mv <br />
+Telephone: 3304111 <br />
+Website: https://foreign.gov.mv/ <br />
+Address: Malé, Maldives <br />"
+
+"<u> '''Ministry of Foreign Affairs''' </u> <br />
+
+
+'''Aminath Abdulla Didi''' <br />
+''Permanent Secretary''<br />
+Email: aminath.didi@foreign.gov.mv <br />
+Telephone:3301484<br />
+Website: https://foreign.gov.mv/ <br />
+Address: Malé, Maldives <br />"
+
 <u> '''Intellectual Property Unit Ministry of Economic Development''' </u> <br /> <br />
 
  Ms. Sinanath Hashim
