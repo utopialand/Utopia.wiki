@@ -6,6 +6,35 @@ Official Language: # <br /><br />
 = Relevant Contact Info =
 ----
 
+"<u> '''Office of the President''' </u> <br />
+
+
+'''Ke Kmal Mesaul''' <br />
+''President''<br />
+Email: pres@palaunet.com<br />
+Telephone:  (680) 767-2403 <br />
+Website: https://www.palaugov.pw/executive-branch/president/ <br />
+Address: 6051 Koror, Palau 96940 <br />"
+
+"<u> '''Office of the President''' </u> <br />
+
+
+'''Secilil Eldebechel''' <br />
+''Chief of Staff''<br />
+Telephone: (680) 488 8732 <br />
+Website: https://www.palaugov.pw/executive-branch/president/staff/ <br />
+Address: 6051 Koror, Palau 96940 <br />"
+
+"<u> '''Bureau of Land and Survey''' </u> <br />
+
+
+'''Sterlina Gabriel''' <br />
+''Director''<br />
+Email: bls@palaunet.com <br />
+Telephone: (680)488-2332/3064 <br />
+Website: https://www.palaugov.pw/executive-branch/ministries/public-infrastructure/bureau-of-land-and-survey/ <br />
+"
+
 <u> '''D''' </u> <br /> <br />
 
 
