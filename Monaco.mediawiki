@@ -8,15 +8,34 @@ Official Language: # <br /><br />
 
 <u> '''D''' </u> <br /> <br />
 
-Monaco
+"<u> '''Office of H.S.H The Prince''' </u> <br />
 
 
+'''Prince Albert II'' <br />
+''Sovereign Prince of Monaco''<br />
+Email: presse@palais.mc <br />
+Telephone: +377 93 25 18 31 <br />
+Website: www.palais.mc <br />
+Address: MC 98015 Monaco Cedex B.P. 518 <br />"
 
-Monaco
+"<u> '''Ministry of State''' </u> <br />
 
 
+'''H.E. Mr Serge TELLE''' <br />
+''Minister of State''<br />
+Email: sgme@gouv.mc <br />
+Telephone: (+377) 98 98 80 00 <br />
+Website: https://en.gouv.mc <br />
+Address: Place de la Visitation MC 98000 MONACO <br />"
 
-Monaco
+"<u> '''Ministry of Foreign Affairs and Cooperation'' </u> <br />
+
+
+'''Mr Gilles TONELLI''' <br />
+''Minister of Foreign Affairs and Cooperation''<br />
+Telephone: (+377) 98 98 89 04 <br />
+Website: https://en.gouv.mc/Government-Institutions/The-Government/Ministry-of-Foreign-Affairs-and-Cooperation/The-Minister-of-Foreign-Affairs-and-Cooperation <br />
+Address: Ministère d'État Place de la Visitation MC 98000 MONACO <br />"
 
 '''N''' <br />
 ''P''<br />
