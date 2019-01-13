@@ -6,6 +6,35 @@ Official Language: # <br /><br />
 = Relevant Contact Info =
 ----
 
+"<u> '''Office of the President''' </u> <br />
+
+
+'''Hage Geingob''' <br />
+''President''<br />
+Email: info.op@op.gov.na <br />
+Telephone: +264 (61) 270 7111 <br />
+Website: http://www.op.gov.na/ <br />
+Address: 1 Engelberg Street, Auasblick, P/Bag 13339, Windhoek <br />"
+
+"<u> '''Office of the Vice President''' </u> <br />
+
+
+'''Nangolo Mbumba''' <br />
+''Vice President''<br />
+Telephone: +264 (61) 270 7202 <br />
+Website: http://www.op.gov.na/ <br />
+Address: Old State House, Robert Mugabe Avenue, Private Bag 13339, Windhoek <br />"
+
+"<u> '''Office of the Prime Minister''' </u> <br />
+
+
+'''Saara Kuugongelwa-Amadhila''' <br />
+''Prime Minister''<br />
+Email: email <br />
+Telephone: +264-61-287 2002 <br />
+Website: http://www.opm.gov.na/ <br />
+Address: P/Bag: 13338, Windhoek <br />"
+
 <u> '''D''' </u> <br /> <br />
 
 
