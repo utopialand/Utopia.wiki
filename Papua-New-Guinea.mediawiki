@@ -6,6 +6,35 @@ Official Language: # <br /><br />
 = Relevant Contact Info =
 ----
 
+"<u> '''Prime Minister's Office''' </u> <br />
+
+
+'''Peter O'Neill''' <br />
+''Prime Minister''<br />
+Telephone: 327 7680 <br />
+Website:http://www.officeofprimeminister.com <br />
+Address: Prime Ministers Office Parliament House,
+Magani Cres, Port Moresby, National Capital District,
+Papua New Guinea <br />"
+
+"<u> '''Ministry of Lands & Physical Planning ''' </u> <br />
+
+
+'''Steno Secretary ''' <br />
+Email: imanio@lands.gov.pg  <br />
+Telephone: (+675) 301 3206  <br />
+Website: http://lands.gov.pg <br />
+Address: Port Moresby, Papua New Guinea <br />"
+
+"<u> '''Ministry of Lands & Physical Planning ''' </u> <br />
+
+
+'''Deputy Secretary ''' <br />
+Email: firompam@lands.gov.pg <br />
+Telephone: (+675) 301 3113  <br />
+Website: http://lands.gov.pg <br />
+Address: Port Moresby, Papua New Guinea <br />"
+
 <u> '''D''' </u> <br /> <br />
 
 
